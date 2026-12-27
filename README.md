@@ -4,7 +4,7 @@
 
 English · [简体中文](README.zh-CN.md)
 
-*Probably the first app written in Eitri.*
+*Probably the first app written in [Eitri](https://eitri.cc).*
 
 ## How it started
 

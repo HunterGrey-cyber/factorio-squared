@@ -4,7 +4,7 @@
 
 [English](README.md) · 简体中文
 
-*这可能是第一个用 Eitri 写出来的应用。*
+*这可能是第一个用 [Eitri](https://eitri.cc) 写出来的应用。*
 
 ## 项目缘起
 
